@@ -1,0 +1,77 @@
+game_num,date,season,level,team,opponent,location,roof,time_window,weather_code,weather_desc,qb_id,health_role,tgt,rec,yds,td,catch_rate,y_per_rec,y_per_tgt
+1,2021-09-02,2021,College,Ohio State,Minnesota,A,Open,Night,1,"Clear, ~70F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+2,2021-09-11,2021,College,Ohio State,Oregon,H,Open,Day,1,"Partly Cloudy, 74F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+3,2021-09-18,2021,College,Ohio State,Tulsa,H,Open,Day,2,"Warm/Humid, ~82F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+4,2021-09-25,2021,College,Ohio State,Akron,H,Open,Night,1,"Clear, ~64F",McCord_OSU,Res,NA,1,9,0,NA,9.0,NA
+5,2021-10-02,2021,College,Ohio State,Rutgers,A,Open,Day,1,"Partly Cloudy, ~72F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+6,2021-10-09,2021,College,Ohio State,Maryland,H,Open,Day,1,"Partly Cloudy, ~73F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+7,2021-10-23,2021,College,Ohio State,Indiana,A,Open,Night,3,"Clear/Chilly, ~48F",Stroud_OSU,Res,NA,2,34,0,NA,17.0,NA
+8,2021-10-30,2021,College,Ohio State,Penn State,H,Open,Night,4,"Rain/Cool, ~50F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+9,2021-11-06,2021,College,Ohio State,Nebraska,A,Open,Day,1,"Sunny, ~62F",Stroud_OSU,Res,NA,2,25,0,NA,12.5,NA
+10,2021-11-13,2021,College,Ohio State,Purdue,H,Open,Day,3,"Cold/Windy, ~39F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+11,2021-11-20,2021,College,Ohio State,Michigan State,H,Open,Day,3,"Overcast/Cold, ~44F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+12,2021-11-27,2021,College,Ohio State,Michigan,A,Open,Day,4,"Snow/Cold, ~32F",Stroud_OSU,Res,NA,0,0,0,NA,NA,NA
+13,2022-01-01,2021,College,Ohio State,Utah,N,Open,Day,1,"Sunny, 60F (Rose Bowl)",Stroud_OSU,WR1,NA,6,71,3,NA,11.8,NA
+14,2022-09-03,2022,College,Ohio State,Notre Dame,H,Open,Night,2,"Humid/Warm, ~78F",Stroud_OSU,WR1,11,5,56,0,0.455,11.2,5.1
+15,2022-09-10,2022,College,Ohio State,Arkansas State,H,Open,Day,1,"Partly Cloudy, ~79F",Stroud_OSU,WR1,9,7,184,3,0.778,26.3,20.4
+16,2022-09-17,2022,College,Ohio State,Toledo,H,Open,Night,1,"Clear, ~75F",Stroud_OSU,WR1,6,6,102,2,1.000,17.0,17.0
+17,2022-09-24,2022,College,Ohio State,Wisconsin,H,Open,Night,1,"Cloudy, ~64F",Stroud_OSU,WR1,5,3,45,0,0.600,15.0,9.0
+18,2022-10-01,2022,College,Ohio State,Rutgers,H,Open,Day,2,"Overcast/Breezy, ~62F",Stroud_OSU,WR1,6,3,18,1,0.500,6.0,3.0
+19,2022-10-08,2022,College,Ohio State,Michigan State,A,Open,Day,1,"Sunny, ~56F",Stroud_OSU,WR1,9,7,131,3,0.778,18.7,14.6
+20,2022-10-22,2022,College,Ohio State,Iowa,H,Open,Day,1,"Sunny, ~68F",Stroud_OSU,WR1,11,7,62,1,0.636,8.9,5.6
+21,2022-10-29,2022,College,Ohio State,Penn State,A,Open,Day,1,"Sunny, ~57F",Stroud_OSU,WR1,12,10,185,0,0.833,18.5,15.4
+22,2022-11-05,2022,College,Ohio State,Northwestern,A,Open,Day,4,"Rain/30+ mph Wind",Stroud_OSU,WR1,8,5,51,0,0.625,10.2,6.4
+23,2022-11-12,2022,College,Ohio State,Indiana,H,Open,Day,4,"Cold/Snow Flurries, ~35F",Stroud_OSU,WR1,12,7,135,1,0.583,19.3,11.3
+24,2022-11-19,2022,College,Ohio State,Maryland,A,Open,Day,3,"Sunny/Cold, ~43F",Stroud_OSU,WR1,11,5,68,0,0.455,13.6,6.2
+25,2022-11-26,2022,College,Ohio State,Michigan,H,Open,Day,1,"Sunny, ~52F",Stroud_OSU,WR1,10,7,120,1,0.700,17.1,12.0
+26,2022-12-31,2022,College,Ohio State,Georgia,N,Dome,Night,0,"Indoor Dome (Peach Bowl)",Stroud_OSU,Inj_Lim,10,5,106,2,0.500,21.2,10.6
+27,2023-09-02,2023,College,Ohio State,Indiana,A,Open,Day,2,"Sunny/Hot, 86F, SW 5 mph",McCord_OSU,WR1,6,2,18,0,0.333,9.0,3.0
+28,2023-09-09,2023,College,Ohio State,Youngstown State,H,Open,Day,1,"Cloudy, 74F, SW 5 mph",McCord_OSU,WR1,12,7,160,2,0.583,22.9,13.3
+29,2023-09-16,2023,College,Ohio State,Western Kentucky,H,Open,Day,1,"Sunny, ~75F",McCord_OSU,WR1,7,5,126,1,0.714,25.2,18.0
+30,2023-09-23,2023,College,Ohio State,Notre Dame,A,Open,Night,1,"Clear, ~66F",McCord_OSU,WR1,7,3,32,0,0.429,10.7,4.6
+31,2023-10-07,2023,College,Ohio State,Maryland,H,Open,Day,2,"Cloudy/Breezy, ~55F",McCord_OSU,WR1,13,8,163,1,0.615,20.4,12.5
+32,2023-10-14,2023,College,Ohio State,Purdue,A,Open,Day,4,"Rain/Windy, ~52F",McCord_OSU,WR1,13,6,105,1,0.462,17.5,8.1
+33,2023-10-21,2023,College,Ohio State,Penn State,H,Open,Day,2,"Cloudy/Breezy, ~56F",McCord_OSU,WR1,16,11,162,1,0.688,14.7,10.1
+34,2023-10-28,2023,College,Ohio State,Wisconsin,A,Open,Night,3,"Clear/Cold, ~39F",McCord_OSU,WR1,11,6,123,2,0.545,20.5,11.2
+35,2023-11-04,2023,College,Ohio State,Rutgers,A,Open,Day,1,"Sunny, ~58F",McCord_OSU,WR1,8,4,25,2,0.500,6.3,3.1
+36,2023-11-11,2023,College,Ohio State,Michigan State,H,Open,Night,3,"Clear/Cold, ~42F",McCord_OSU,WR1,9,7,149,2,0.778,21.3,16.6
+37,2023-11-18,2023,College,Ohio State,Minnesota,H,Open,Day,1,"Sunny, ~50F",McCord_OSU,WR1,6,3,30,1,0.500,10.0,5.0
+38,2023-11-25,2023,College,Ohio State,Michigan,A,Open,Day,3,"Cloudy/Cold, ~37F",McCord_OSU,WR1,9,5,118,1,0.556,23.6,13.1
+39,2024-09-08,2024,NFL,Arizona Cardinals,Buffalo Bills,A,Open,Day,2,"Breezy/Cool, ~61F",Murray_ARI,WR1,NA,1,4,0,NA,4.0,NA
+40,2024-09-15,2024,NFL,Arizona Cardinals,Los Angeles Rams,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,4,130,2,NA,32.5,NA
+41,2024-09-22,2024,NFL,Arizona Cardinals,Detroit Lions,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,5,64,1,NA,12.8,NA
+42,2024-09-29,2024,NFL,Arizona Cardinals,Washington Commanders,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,5,45,1,NA,9.0,NA
+43,2024-10-06,2024,NFL,Arizona Cardinals,San Francisco 49ers,A,Open,Twilight,2,"Hot/Sunny, ~88F",Murray_ARI,WR1,NA,2,36,0,NA,18.0,NA
+44,2024-10-13,2024,NFL,Arizona Cardinals,Green Bay Packers,A,Open,Day,4,"Rain/Windy, ~49F",Murray_ARI,Inj_Lim,NA,0,0,0,NA,NA,NA
+45,2024-10-21,2024,NFL,Arizona Cardinals,Los Angeles Chargers,H,Dome,Night,0,"Retractable Dome",Murray_ARI,WR1,NA,3,21,0,NA,7.0,NA
+46,2024-10-27,2024,NFL,Arizona Cardinals,Miami Dolphins,A,Open,Day,2,"Hot/Humid, ~84F",Murray_ARI,WR1,NA,6,111,1,NA,18.5,NA
+47,2024-11-03,2024,NFL,Arizona Cardinals,Chicago Bears,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,2,34,0,NA,17.0,NA
+48,2024-11-10,2024,NFL,Arizona Cardinals,New York Jets,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,5,54,1,NA,10.8,NA
+49,2024-11-24,2024,NFL,Arizona Cardinals,Seattle Seahawks,A,Open,Twilight,4,"Rain/Cool, ~48F",Murray_ARI,WR1,NA,3,47,0,NA,15.7,NA
+50,2024-12-01,2024,NFL,Arizona Cardinals,Minnesota Vikings,A,Dome,Day,0,"Indoor Dome",Murray_ARI,WR1,NA,5,60,1,NA,12.0,NA
+51,2024-12-08,2024,NFL,Arizona Cardinals,Seattle Seahawks,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,4,49,0,NA,12.3,NA
+52,2024-12-15,2024,NFL,Arizona Cardinals,New England Patriots,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,2,32,0,NA,16.0,NA
+53,2024-12-22,2024,NFL,Arizona Cardinals,Carolina Panthers,A,Open,Day,3,"Sunny/Cold, ~41F",Murray_ARI,WR1,NA,4,39,0,NA,9.8,NA
+54,2024-12-28,2024,NFL,Arizona Cardinals,Los Angeles Rams,A,Dome,Night,0,"Fixed Canopy",Murray_ARI,WR1,NA,6,96,0,NA,16.0,NA
+55,2025-01-05,2024,NFL,Arizona Cardinals,San Francisco 49ers,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,5,63,1,NA,12.6,NA
+56,2025-09-07,2025,NFL,Arizona Cardinals,New Orleans Saints,A,Dome,Day,0,"Indoor Dome",Murray_ARI,WR1,NA,5,71,1,NA,14.2,NA
+57,2025-09-14,2025,NFL,Arizona Cardinals,Carolina Panthers,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,2,27,0,NA,13.5,NA
+58,2025-09-21,2025,NFL,Arizona Cardinals,San Francisco 49ers,A,Open,Twilight,1,"Sunny/Mild, ~75F",Murray_ARI,WR1,NA,3,44,0,NA,14.7,NA
+59,2025-09-25,2025,NFL,Arizona Cardinals,Seattle Seahawks,H,Dome,Night,0,"Retractable Dome",Murray_ARI,WR1,NA,6,66,1,NA,11.0,NA
+60,2025-10-05,2025,NFL,Arizona Cardinals,Tennessee Titans,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,NA,4,98,0,NA,24.5,NA
+61,2025-10-12,2025,NFL,Arizona Cardinals,Indianapolis Colts,A,Dome,Day,0,"Retractable Dome",Brissett_ARI,Inj_Lim,NA,2,32,0,NA,16.0,NA
+62,2025-10-19,2025,NFL,Arizona Cardinals,Green Bay Packers,H,Dome,Twilight,0,"Retractable Dome",Brissett_ARI,WR1,NA,2,58,0,NA,29.0,NA
+63,2025-11-03,2025,NFL,Arizona Cardinals,Dallas Cowboys,A,Dome,Night,0,"Retractable Dome",Brissett_ARI,WR1,NA,7,96,1,NA,13.7,NA
+64,2025-11-09,2025,NFL,Arizona Cardinals,Seattle Seahawks,A,Open,Twilight,2,"Overcast/Damp, ~52F",Brissett_ARI,WR1,10,3,33,1,0.300,11.0,3.3
+65,2025-11-30,2025,NFL,Arizona Cardinals,Tampa Bay Buccaneers,A,Open,Day,1,"Partly Cloudy, ~74F",Brissett_ARI,Inj_Lim,NA,6,69,0,NA,11.5,NA
+66,2025-12-21,2025,NFL,Arizona Cardinals,Atlanta Falcons,H,Dome,Twilight,0,"Retractable Dome",Brissett_ARI,Inj_Lim,NA,1,14,0,NA,14.0,NA
+67,2025-12-28,2025,NFL,Arizona Cardinals,Cincinnati Bengals,A,Open,Day,3,"Cold/Overcast, ~38F",Brissett_ARI,Inj_Lim,NA,0,0,0,NA,NA,NA
+68,2026-09-13,2026,NFL,Arizona Cardinals,Los Angeles Chargers,A,Dome,Twilight,0,"Fixed Canopy",Murray_ARI,WR1,3,1,33,0,0.333,33.0,11.0
+69,2026-09-20,2026,NFL,Arizona Cardinals,Seattle Seahawks,H,Dome,Twilight,0,"Retractable Dome",Murray_ARI,WR1,1,0,0,0,0.000,NA,0.0
+70,2026-09-27,2026,NFL,Arizona Cardinals,San Francisco 49ers,A,Open,Twilight,1,"Clear/Mild, ~72F",Murray_ARI,WR1,5,3,40,0,0.600,13.3,8.0
+71,2026-10-04,2026,NFL,Arizona Cardinals,New York Giants,A,Open,Day,1,"Partly Cloudy, ~64F",Murray_ARI,WR1,4,1,12,1,0.250,12.0,3.0
+72,2026-10-18,2026,NFL,Houston Texans,Jacksonville Jaguars,A,Open,Intl_AM,2,"London - Overcast/Damp",Stroud_HOU,WR1,4,3,34,0,0.750,11.3,8.5
+73,2026-10-25,2026,NFL,Houston Texans,New York Giants,H,Dome,Day,0,"Retractable Dome",Stroud_HOU,WR1,4,1,6,1,0.250,6.0,1.5
+74,2026-11-08,2026,NFL,Houston Texans,Los Angeles Chargers,A,Dome,Twilight,0,"Fixed Canopy",Stroud_HOU,WR1,3,2,20,0,0.667,10.0,6.7
+75,2026-11-29,2026,NFL,Houston Texans,Baltimore Ravens,H,Dome,Day,0,"Retractable Dome",Stroud_HOU,Inj_Lim,4,4,63,1,1.000,15.8,15.8
+76,2026-12-06,2026,NFL,Houston Texans,Pittsburgh Steelers,A,Open,Night,3,"Cold/Clear, ~34F",Stroud_HOU,WR1,6,4,48,0,0.667,12.0,8.0
