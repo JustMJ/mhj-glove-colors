@@ -39,3 +39,17 @@ ax.set_xlabel("Number of games"); ax.xaxis.grid(True, color=GRID); ax.set_axisbe
 ax.legend(frameon=False, loc="lower right"); ax.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(5))
 ax.set_title("Glove color depends heavily on level of play", color=TXT, loc="left", fontsize=13, fontweight="bold")
 fig.tight_layout(); fig.savefig(f"{out}/fig2_glove_by_level.png", dpi=180, facecolor="white")
+
+# Figure 3: NFL drop rate (drops per target) by glove color
+n = d[(d.level == "NFL") & d.drops.notna()]
+agg = n.groupby("glove_color").agg(drops=("drops", "sum"), tgt=("tgt", "sum")).reindex(order)
+rate = agg.drops / agg.tgt * 100
+fig, ax = plt.subplots(figsize=(8, 3.4))
+ax.barh(range(3), rate.values, height=0.55, color=BLUE)
+for i, (r_, dr, t) in enumerate(zip(rate.values, agg.drops.values, agg.tgt.values)):
+    ax.text(r_ + 0.15, i, f"{r_:.1f}%  ({int(dr)} drops on {int(t)} targets)", va="center", color=TXT, fontsize=10)
+ax.set_yticks(range(3)); ax.set_yticklabels([c.title() for c in order]); ax.invert_yaxis()
+ax.set_xlim(0, 10); ax.set_xlabel("Drops per 100 targets"); ax.xaxis.grid(True, color=GRID); ax.set_axisbelow(True); ax.tick_params(length=0)
+ax.set_title("NFL drop rate by glove color (PFR charting)", color=TXT, loc="left", fontsize=13, fontweight="bold")
+fig.text(0.01, 0.01, "NFL regular-season games, 2024 to 2026. College drops are not publicly charted.", color=TXT2, fontsize=9)
+fig.tight_layout(rect=(0, 0.05, 1, 1)); fig.savefig(f"{out}/fig3_nfl_drop_rate.png", dpi=180, facecolor="white")
