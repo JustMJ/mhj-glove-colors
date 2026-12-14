@@ -1,8 +1,8 @@
 # Does Glove Color Track Marvin Harrison Jr.'s Receiving Output?
 
-This project began with a speculative question about Marvin Harrison Jr., the former Ohio State and Arizona Cardinals wide receiver now with the Houston Texans: is he red-green color blind? Color vision cannot be observed from the stands, but one behavior that can be observed is the color of the gloves a receiver wears. If color perception played some role in how he tracks the ball or his own hands, his receiving output might differ systematically by glove color, and red gloves would be the natural place to look. This repository assembles a game-by-game dataset to test that idea and reports what a first pass at the data shows.
+If color perception played some role in how he tracks the ball or his own hands, his receiving output might differ systematically by glove color, and red gloves would be the natural place to look. This repository assembles a game-by-game dataset to test that idea and reports what a first pass at the data shows.
 
-The short answer is that it does not. Raw averages make red gloves look like a good-luck charm, but that pattern disappears once the analysis accounts for the fact that most of his red-glove games came in college, where his production was much higher across the board. Per-game drop data for his NFL games, charted by Pro Football Reference, tell the same story: he dropped passes at nearly identical rates in white and dark gloves.
+Raw averages make red gloves look good, but that pattern disappears once the analysis accounts for the fact that most of his red-glove games came in college, where his production was much higher across the board. Per-game drop data for his NFL games, charted by Pro Football Reference, tell the same story: he dropped passes at nearly identical rates in white and dark gloves.
 
 ## Prior discussion
 
@@ -10,11 +10,11 @@ The idea is not original to this project. In December 2026 a social media video 
 
 ## Data and method
 
-The starting point is a 76-game receiving log covering his college career at Ohio State (2021 to 2023, 38 games) and his NFL career with Arizona and Houston (2024 to 2026, 38 games). Each game carries context variables (home or away, dome or open stadium, kickoff window, weather, starting quarterback, and his health or depth-chart role) alongside receptions, yards, touchdowns, and targets where available.
+76-game receiving log covering his college career at Ohio State (2021 to 2023, 38 games) and his NFL career with Arizona and Houston (2024 to 2026, 38 games). Each game carries context variables (home or away, dome or open stadium, kickoff window, weather, starting quarterback, and his health or depth-chart role) alongside receptions, yards, touchdowns, and targets where available.
 
-For the 38 NFL games, I added per-game drops and filled in missing targets from the nflverse data project (nflverse, 2026), which republishes Pro Football Reference's advanced receiving data and the NFL's official play-by-play statistics. Pro Football Reference charts a drop as an incomplete pass that, in the charter's judgment, the receiver should have caught; drop rate is reported here as drops per target. As a check on the merge, receptions and yards from nflverse matched the original log in all 38 games. Targets agreed in 9 of the 10 NFL games where the log already had them; for the one disagreement (game 64, 10 targets in the log versus 12 in nflverse), the log value was kept. No comparable public source charts drops for college games, so drops cover the NFL only.
+For the 38 NFL games, I added per-game drops and filled in missing targets from the nflverse data project (nflverse, 2026), which republishes Pro Football Reference's advanced receiving data and the NFL's official play-by-play statistics. Drop rate is reported here as drops per target. No public source charts drops for college games, so drops cover the NFL only.
 
-Glove color was then coded for each game from dated, captioned game photographs in the Alamy and Imagn sports photo archives. Each coded game records the photo used, a link to it, and a confidence rating reflecting how clearly the gloves were visible. Of the 76 games, 64 could be coded (48 with high confidence, 13 medium, 3 low): 31 games in white gloves, 25 in black, and 8 in red. The 12 uncoded games are mostly from 2021, when he was a reserve with few or no catches and rarely appeared in photographs.
+Glove color was then coded for each game from dated, captioned game photographs in the Alamy and Imagn sports photo archives using Claude. Each coded game records the photo used, a link to it, and a confidence rating (from Claude) reflecting how clearly the gloves were visible. Of the 76 games, 64 could be coded (48 with high confidence, 13 medium, 3 low): 31 games in white gloves, 25 in black, and 8 in red. The 12 uncoded games are mostly from 2021, when he was a reserve with few or no catches and rarely appeared in photographs.
 
 ## Findings
 
