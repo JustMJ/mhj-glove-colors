@@ -1,8 +1,12 @@
 # Does Glove Color Track Marvin Harrison Jr.'s Receiving Output?
 
-This project began with a speculative question about Marvin Harrison Jr., the former Ohio State and Arizona Cardinals wide receiver now with the Houston Texans (per the game log): is he red-green color blind? Color vision cannot be observed from the stands, but one behavior that can be observed is the color of the gloves a receiver wears. If color perception played some role in how he tracks the ball or his own hands, his receiving output might differ systematically by glove color, and red gloves would be the natural place to look. This repository assembles a game-by-game dataset to test that idea and reports what a first pass at the data shows.
+This project began with a speculative question about Marvin Harrison Jr., the former Ohio State and Arizona Cardinals wide receiver now with the Houston Texans: is he red-green color blind? Color vision cannot be observed from the stands, but one behavior that can be observed is the color of the gloves a receiver wears. If color perception played some role in how he tracks the ball or his own hands, his receiving output might differ systematically by glove color, and red gloves would be the natural place to look. This repository assembles a game-by-game dataset to test that idea and reports what a first pass at the data shows.
 
 The short answer is that it does not. Raw averages make red gloves look like a good-luck charm, but that pattern disappears once the analysis accounts for the fact that most of his red-glove games came in college, where his production was much higher across the board.
+
+## Prior discussion
+
+The idea is not original to this project. In December 2026 a social media video arguing that Harrison has undiagnosed red-green color blindness, and that he tracks the ball worse in dark gloves, circulated widely and drew coverage from several outlets (Flavius, 2026; Witte, 2026a), including support from former Chiefs receiver Gehrig Dieter (Witte, 2026b; Wisevoter Sports Desk, 2026). The statistical checks published so far have used NFL charting data and reported mixed results: a lower career drop rate in white gloves (6.0%) than in black or red (7.1%), a gap described as not significant, alongside slightly more yards per route run in dark gloves (Champagne, 2026; NFL Desk, 2026; Toole, 2026). The present analysis complements that work in two ways. It adds his college games, and it shows that comparisons pooling college and NFL games need to account for level of play, because glove color and level are strongly related. It cannot, however, examine drops, which this dataset does not record.
 
 ## Data and method
 
@@ -25,6 +29,24 @@ To put a single number on this, I fit an ordinary least squares regression predi
 ## Limitations
 
 Several features of the data limit what can be concluded. The most basic is that performance data cannot diagnose color vision, so even a strong glove effect would have been only indirect evidence; a null result here says that glove color does not predict his production, not that his color vision is typical. The sample is also small, particularly for red gloves (8 games), so modest effects would be hard to detect. Targets are missing for most NFL games, which prevents a catch-rate comparison at that level, and catch rate is arguably the outcome most relevant to visual tracking. Finally, each game was coded from a single photograph, so a mid-game glove change would be missed, and glove color does not follow uniform color, which means it could not be inferred for games without a usable photo.
+
+## References
+
+These are news and media sources rather than peer-reviewed research, cited to document the public discussion of the theory.
+
+Champagne, R. (2026, December 13). *Marvin Harrison Jr.: What do the numbers say about his gloves?* DAZN. https://www.dazn.com/en-US/news/football/marvin-harrison-jr-texans-white-gloves-receptions-nfl/1q0tsfb5forvq18qi7x3jlnezl
+
+Flavius, L. (2026, December 11). *Social media detective uncovers wild theory that Marvin Harrison Jr. has "undiagnosed color blindness," and the evidence is hard to dispute* [Video]. Total Pro Sports, via NewsBreak. https://www.newsbreak.com/total-pro-sports-313944020/5063383218116-social-media-detective-uncovers-wild-theory-that-marvin-harrison-jr-has-undiagnosed-color-blindness-and-the-evidence-is-hard-to-dispute-video
+
+NFL Desk. (2026, December 13). *The white glove theory: Marvin Harrison Jr. drops fewer passes in white, but gains more yards in dark colors.* Archysport. https://www.archysport.com/2026/12/the-white-glove-theory-marvin-harrison-jr-drops-fewer-passes-in-white-but-gains-more-yards-in-dark-colors/
+
+Toole, C. (2026, December 11). *Viral theory linking Marvin Harrison Jr.'s struggles with colorblindness doesn't seem to be supported by the stats.* BroBible. https://brobible.com/sports/article/marvin-harrison-jr-gloves-colorblindness-theory-stats/
+
+Wisevoter Sports Desk. (2026, December 10). *Former Chiefs receiver Gehrig Dieter backs white gloves theory for Marvin Harrison Jr.* Wisevoter. https://wisevoter.com/world/us/2026/12/10/gehrig-dieter-white-gloves-theory-marvin-harrison
+
+Witte, C. (2026a, December 9). *NFL fans react to bizarre theory linking Marvin Harrison Jr.'s performance to possible color blindness.* Pro Football Network. https://www.profootballnetwork.com/nfl-fans-react-marvin-harrison-jr-possible-color-blindness-theory/ (Also syndicated on Yahoo Sports: https://sports.yahoo.com/nfl/articles/makes-lot-sense-insane-nfl-033118463.html)
+
+Witte, C. (2026b, December 10). *Texans WR Marvin Harrison Jr. draws white gloves theory support from former Chiefs WR Gehrig Dieter.* Pro Football Network. https://www.profootballnetwork.com/sb-champ-buy-color-blindness-theory-marvin-harrison-jr/
 
 ## Repository contents
 
